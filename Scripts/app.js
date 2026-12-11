@@ -36,13 +36,14 @@ const CATEGORIAS = [
       { id: "c2", nombre: "Sextos x 12", precio: 25000, desc: "Se eleva con luz roja y estallido final.", img: "assets/sextos.jfif", destacado: true },
       { id: "c3", nombre: "Misil x 25", precio: 10000, desc: "25 misilies que suben silvando y estallan al final.", img: "assets/misil 25.jfif" },
       { id: "c4", nombre: "Bazuca 300 tiros", precio: 150000, desc: "300 Disparos llenos de luces de colores y cracker.", img: "assets/bazuca.jfif" },
-      { id: "c5", nombre: "Cohetico Lunar x 12", precio: 6000, desc: "Sube, silva y estalla, el cohete que llena de sonido y emoción cualquier celebración.", img: "assets/cohetico.jfif", destacado: true },
-      { id: "c6", nombre: "Avioncitos de Noche", precio: 2500, desc: "Disfruta de un espectáculo volador de luces.", img: "assets/avioncitos.jfif" }
+      { id: "c5", nombre: "Bazuca Pro 105 tiros", precio: 60000, desc: "105 Disparos llenos de luces de colores y cracker.", img: "assets/bazuca pro.jpg" },
+      { id: "c6", nombre: "Cohetico Lunar x 12", precio: 6000, desc: "Sube, silva y estalla, el cohete que llena de sonido y emoción cualquier celebración.", img: "assets/cohetico.jfif", destacado: true },
+      { id: "c7", nombre: "Avioncitos de Noche", precio: 2500, desc: "Disfruta de un espectáculo volador de luces.", img: "assets/avioncitos.jfif" }
     ]},
   { id: "velas", nombre: "Velas crackers", icono: "✨", img: "assets/velas_ref.jfif",g: ["#ffc83d", "#6b2a00"],
     desc: "Para llevar en la mano de forma segura con guantes. Perfectas para bodas y cumpleaños.",
     productos: [
-      { id: "g1", nombre: "Tubo cracker x 10 tiros", precio: 5000, desc: "10 Tiros llenos de colores y cracker.", img: "assets/tubo 10.jfif" },
+      
       { id: "g2", nombre: "Tubo cracker x 15 tiros", precio: 7000, desc: "15 Tiros llenos de colores y cracker.", img: "assets/tubox15.jfif" },
       { id: "g3", nombre: "Tubo cracker x 20 tiros", precio: 9000, desc: "20 Tiros llenos de colores y cracker.", img: "assets/tubo x 20.jfif", destacado: true },
       { id: "g4", nombre: "Tubo cracker x 25 tiros", precio: 12000, desc: "25 Tiros llenos de colores y cracker.", img: "assets/tubo x 25.jfif" },
@@ -53,7 +54,6 @@ const CATEGORIAS = [
     productos: [
       { id: "f1", nombre: "Triángulo Grande", precio: 700, desc: "Explota con un sonido fuerte.", img: "assets/triangulo g.jfif" },
       { id: "f2", nombre: "Triángulo Mediano", precio: 500, desc: "Explota con un sonido fuerte.", img: "assets/triangulo m.jfif" },
-      { id: "f3", nombre: "Triángulo Pequeño", precio: 300, desc: "Explota con un sonido un poco mas suave.", img: "assets/triangulo p.jfif" },
       { id: "f4", nombre: "Tumbarranchos", precio: 400, desc: "Explota fuerte, recomendado para llenar el año viejo", img: "assets/tumbarranchos.jfif" },
       { id: "f5", nombre: "Tumbarranchitos", precio: 200, desc: "Explota con un sonido suave.", img: "assets/tumbarranchitos.jfif" },
       { id: "f6", nombre: "Matasuegras", precio: 5000, desc: "Explota provocando un sonido muy fuerte.", img: "assets/matasuegra.jfif" },
@@ -63,7 +63,7 @@ const CATEGORIAS = [
     desc: "Productos listos para celebrar y divertirse con seguridad.",
     productos: [
       
-      { id: "k1", nombre: "Super Barril cracker", precio: 6000, desc: "Efecto de cracker, duracion minuto y medio.", img: "assets/barril.jfif", destacado: true },
+      { id: "k1", nombre: "Super Barril cracker", precio: 5000, desc: "Efecto de cracker, duracion minuto y medio.", img: "assets/barril.jfif", destacado: true },
       { id: "k2", nombre: "Huevitos de Dinosauro", precio: 300, desc: "Explosion de cracker pequeño.", img: "assets/huevitos.jfif" },
       { id: "k3", nombre: "Martinicas x 150", precio: 13000, desc: "Raspala y diviertete mirando como salta.", img: "assets/martinicas.jfif" },
       { id: "k4", nombre: "Mini fo x 10", precio: 1200, desc: "Raspalos en la caja y mira como explota 1 veces.", img: "assets/mini fo.jfif" },
@@ -74,9 +74,10 @@ const CATEGORIAS = [
       { id: "k9", nombre: "tote 2 golpe x 20", precio: 4000, desc: "Raspalos en la caja y mira como explota 2 veces.", img: "assets/mini fo 2.jfif" },
       { id: "k10", nombre: "tote 4 golpe x 6", precio: 3000, desc: "Raspalos en la caja y mira como explota 4 veces.", img: "assets/4golpes.jfif" },
       { id: "k11", nombre: "Bola Packman", precio: 4000, desc: "Explota de forma amplia con cracker y luces doradas.", img: "assets/packman.jfif" },
-      { id: "k12", nombre: "Chispitas Mariposas ", precio: 2500, desc: "Bengalitas de luces en forma de estrellitas.", img: "assets/chispitas.jfif", destacado: true },
-      { id: "k13", nombre: "Super Torpedos x 20", precio: 5000, desc: "Tiralo contra el suelo y escucha el estallido.", img: "assets/super torpedo.jfif" },
-      { id: "k14", nombre: "Metralleta x 16 tiros", precio: 2000, desc: "16 Disparos llenos de diversion y alegria.", img: "assets/metralleta.jfif" }
+      { id: "k12", nombre: "Bolas Crackers", precio: 3000, desc: "Explota de forma amplia con cracker.", img: "assets/bolas crackers.jpg"},
+      { id: "k13", nombre: "Chispitas Mariposas ", precio: 2500, desc: "Bengalitas de luces en forma de estrellitas.", img: "assets/chispitas.jfif", destacado: true },
+      { id: "k14", nombre: "Super Torpedos x 20", precio: 4500, desc: "Tiralo contra el suelo y escucha el estallido.", img: "assets/super torpedo.jfif" },
+      { id: "k15", nombre: "Metralleta x 16 tiros", precio: 2000, desc: "16 Disparos llenos de diversion y alegria.", img: "assets/metralleta.jfif" }
     ]},
 ];
 
